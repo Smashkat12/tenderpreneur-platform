@@ -1,0 +1,5 @@
+2025-08-12 13:03:00.421 | INFO     | awslabs.aws_support_mcp_server.server:main:704 | 126807149781120:17422 | {'diagnostics': True} - AWS Support MCP Server starting up. Log file: /home/smash/Documents/dev-env/momo/logs/mcp_support_server.log
+2025-08-12 13:03:00.421 | INFO     | awslabs.aws_support_mcp_server.server:main:706 | 126807149781120:17422 | {'diagnostics': True} - Debug mode: True
+2025-08-12 13:03:00.421 | DEBUG    | awslabs.aws_support_mcp_server.server:main:710 | 126807149781120:17422 | {'diagnostics': True} - Enabling detailed performance tracking and error monitoring
+2025-08-12 13:03:00.421 | DEBUG    | awslabs.aws_support_mcp_server.server:main:715 | 126807149781120:17422 | {'diagnostics': True} - Starting awslabs_support_mcp_server MCP server
+2025-08-12 13:03:00.421 | INFO     | awslabs.aws_support_mcp_server.server:main:718 | 126807149781120:17422 | {'diagnostics': True} - Starting AWS Support MCP Server with stdio transport
